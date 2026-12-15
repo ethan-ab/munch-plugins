@@ -1,0 +1,11 @@
+{
+  "author": {
+    "name": "Munch"
+  },
+  "description": "Find companies, identify decision makers and research buying signals with Munch.",
+  "homepage": "https://use-munch.com/",
+  "icon": "./assets/icon.png",
+  "license": "MIT",
+  "name": "munch",
+  "version": "0.1.0"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "munch": {
+      "type": "http",
+      "url": "https://api.use-munch.com/mcp"
+    }
+  }
+}
