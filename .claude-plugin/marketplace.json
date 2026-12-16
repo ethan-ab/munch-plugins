@@ -1,0 +1,16 @@
+{
+  "name": "munch",
+  "owner": {
+    "name": "Munch"
+  },
+  "metadata": {
+    "description": "Munch business research tools for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "munch",
+      "source": "./plugins/munch",
+      "description": "Research companies, professional roles and public activity with Munch."
+    }
+  ]
+}
