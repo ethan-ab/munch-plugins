@@ -2,7 +2,7 @@
   "author": {
     "name": "Munch"
   },
-  "description": "Find companies, identify decision makers and research buying signals with Munch.",
+  "description": "Research companies, roles and public activity. Lookups can return work emails or phone numbers. Munch does not automatically notify people in results. Opt out at sales@use-munch.com.",
   "homepage": "https://use-munch.com/",
   "icon": ".claude-plugin/icon.png",
   "keywords": [
@@ -16,5 +16,5 @@
   "privacyPolicyUrl": "https://use-munch.com/privacy/",
   "repository": "https://github.com/ethan-ab/munch-plugins",
   "supportUrl": "https://use-munch.com/contact/",
-  "version": "0.1.1"
+  "version": "0.1.2"
 }

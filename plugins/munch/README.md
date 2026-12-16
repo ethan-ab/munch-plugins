@@ -14,15 +14,25 @@ Connect Munch in your assistant and approve access through the Munch sign-in pag
 
 Public activity can indicate interest. It does not establish purchase intent. Check the evidence before acting on it.
 
-## Business contact data
+## Contact sources, legal basis and opt-out
 
 **Sources.** People searches may return a name, role, employer, professional profile and unverified email. A customer can separately request a work email, direct line or mobile number for a person found through Munch or identified by a customer-supplied LinkedIn profile. Munch sends relevant identifiers to business contact providers through [Treg](https://treg.io/privacy). Email sources can include QuickEnrich, BlitzAPI, Hunter and Findymail. The provider varies by lookup. Munch may send a work email to a verification service. A match can be inferred, incomplete or incorrect.
 
 **Purpose and retention.** Munch returns the requested details to the customer’s workspace and connected assistant. It caches the lookup result, including a miss, for up to 90 days so the workspace can reuse it without paying twice. A later search can request fresh data.
 
-**Legal basis.** Munch is assessing whether legitimate interests can justify identifying a professional for a specific work-related inquiry. We have not established a legal basis for retaining and sharing all named contact details, including work emails and mobile numbers. We have not verified the original sources of all phone numbers. A public profile or a successful email check does not demonstrate consent.
+**Legal basis.** We are assessing legitimate interests for targeted professional searches. We have yet to establish a basis for retaining and sharing every category of contact data, including work emails and mobile numbers. We cannot verify the original source of every phone number. A public profile or verified address does not establish consent.
 
 **Removal and opt-out.** Email [sales@use-munch.com](mailto:sales@use-munch.com) directly to ask about the source, correct or delete contact details, or object to future lookups. You do not need a Munch account or a referral from a customer. Identify the record with a professional profile URL or your name and employer’s website. Include the country code if you provide a phone number. Keep passwords and identity documents out of the email.
+
+## Activity searches and individual notice
+
+**What gets recorded.** A search can connect a person’s name and employer to a public LinkedIn post, comment or reaction. A team search can also include X activity and followers, depending on the selected accounts and settings. The workspace and connected assistant can receive the matched action and its source. A reaction alone does not establish that someone plans to buy.
+
+**Saved searches.** Saving a search stores criteria in the workspace. Running a saved search is a separate action that can return new matches. Customers may keep or export results.
+
+**Who gets notified.** Munch does not automatically notify individuals when their profile, activity or contact details appear in a result. A customer’s approval to run a search is not notice to the people it returns. Before requesting identifiable activity, establish who will inform the people concerned, how and when. If that is unresolved, use company-level research instead.
+
+If you appear in a result, email [sales@use-munch.com](mailto:sales@use-munch.com) with a profile or post link to ask about the source or object to the use of your activity. State whether your request also covers contact lookups. Support reviews each request manually.
 
 ## What the assistant can do
 
@@ -32,7 +42,7 @@ The three skills guide company, people and activity searches. The same server al
 
 The assistant sends the tool arguments to Munch. These can include your search brief, target companies, roles, profile links and filters. Munch forwards relevant inputs to data providers and records usage, search details and cost. Search results go back to your assistant.
 
-Saving an intent stores its search criteria in your workspace. Avoid including confidential information in your brief.
+Avoid including confidential information in your brief.
 
 Read the [privacy policy](https://use-munch.com/privacy/) or [contact Munch](https://use-munch.com/contact/) for help.
 
