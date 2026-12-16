@@ -5,8 +5,16 @@
   "description": "Find companies, identify decision makers and research buying signals with Munch.",
   "homepage": "https://use-munch.com/",
   "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "company research",
+    "B2B",
+    "decision makers",
+    "buying signals"
+  ],
   "license": "MIT",
   "name": "munch",
   "privacyPolicyUrl": "https://use-munch.com/privacy/",
-  "version": "0.1.0"
+  "repository": "https://github.com/ethan-ab/munch-plugins",
+  "supportUrl": "https://use-munch.com/contact/",
+  "version": "0.1.1"
 }
